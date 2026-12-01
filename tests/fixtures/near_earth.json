@@ -1,0 +1,15 @@
+{
+  "description": "Fixed regression elements from ESA dSGP4 README ISS quick start, with recomputed standard TLE checksums. The OMM below is a synthetic six-digit identifier case, not a real satellite product.",
+  "source": "https://github.com/esa/dSGP4",
+  "line1": "1 25544U 98067A   24060.50000000  .00016717  00000-0  30134-3 0  9993",
+  "line2": "2 25544  51.6403 124.7938 0005102 220.2782 248.4427 15.50010353440288",
+  "omm": {
+    "OBJECT_NAME": "SYNTHETIC-148493", "OBJECT_ID": "1998-067A",
+    "CENTER_NAME": "EARTH", "REF_FRAME": "TEME", "TIME_SYSTEM": "UTC", "MEAN_ELEMENT_THEORY": "SGP4",
+    "EPOCH": "2024-02-29T12:00:00.000000", "MEAN_MOTION": "15.50010353", "ECCENTRICITY": "0.0005102",
+    "INCLINATION": "51.6403", "RA_OF_ASC_NODE": "124.7938", "ARG_OF_PERICENTER": "220.2782",
+    "MEAN_ANOMALY": "248.4427", "EPHEMERIS_TYPE": "0", "CLASSIFICATION_TYPE": "U",
+    "NORAD_CAT_ID": "148493", "ELEMENT_SET_NO": "999", "REV_AT_EPOCH": "44028",
+    "BSTAR": "0.00030134", "MEAN_MOTION_DOT": "0.00016717", "MEAN_MOTION_DDOT": "0"
+  }
+}

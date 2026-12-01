@@ -1,0 +1,19 @@
+# Fill these fields for each new study before creating a runnable configuration.
+object_id: null
+input_information:
+  products: []
+  cutoff: null
+  upstream_support: unknown
+reference:
+  product: null
+  frame: null
+  time_scale: null
+history_seconds: null
+forecast_seconds: null
+splits:
+  training: []
+  selection: []
+  evaluation: []
+methods: []
+primary_metric: null
+resource_limit: null

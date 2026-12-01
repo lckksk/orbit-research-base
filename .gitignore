@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.conda/
+.pytest_cache/
+.cache/
+build/
+dist/
+*.egg-info/
+.env
+.env.*
+!.env.example
+/data/
+/artifacts/
+*.log

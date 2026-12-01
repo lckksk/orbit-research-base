@@ -1,0 +1,25 @@
+# Solve this recipe only on Windows x86-64.  Exact transitive builds are recorded
+# after a successful solve by scripts/export_environment.py.
+name: orbitforecast
+channels:
+  - https://conda.anaconda.org/tudat-team
+  - https://conda.anaconda.org/conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  # Initialize NumPy independently of Torch's bundled Intel OpenMP runtime.
+  - libblas=*=*_openblas
+  - libcblas=*=*_openblas
+  - liblapack=*=*_openblas
+  - libopenblas=*=pthreads_*
+  - astropy>=7,<8
+  - tudatpy=1.0.0
+  - scipy
+  - pyyaml
+  - pytest
+  - pip
+  - setuptools
+  - wheel
+# Direct pip packages are installed by scripts/bootstrap_env.ps1.  Torch needs
+# the official CPU-only PyTorch index; the remaining packages use public PyPI.

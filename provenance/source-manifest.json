@@ -1,0 +1,245 @@
+{
+  "source_repository": "orbitforecast",
+  "source_head": "9929c583e73e1126d37bac1b3287538c7cd2b9cd",
+  "snapshot_note": "Copied from the working tree; per-file hashes identify actual contents, including any uncommitted source changes.",
+  "module_count": 33,
+  "files": [
+    {
+      "source": "environment.yml",
+      "destination": "environments/upstream-windows.yml",
+      "sha256": "534cf269a7b6a1ac8ddf298ce9bcae37795c683fe3f3ef4499b6bc05c108ec51"
+    },
+    {
+      "source": "src/orbitforecast/__init__.py",
+      "destination": "src/orbitforecast/__init__.py",
+      "sha256": "d82906525eb22b1d680373d994a88ecf4578c3f9637b519561f087e3124cd9cb",
+      "source_sha256": "4cb99eb6395da28d4ce65f56c6ce2a0dc51d4249f42976bf2531deb68713d197",
+      "adaptation": "Use the extracted distribution name when reporting package version."
+    },
+    {
+      "source": "src/orbitforecast/dynamics/__init__.py",
+      "destination": "src/orbitforecast/dynamics/__init__.py",
+      "sha256": "d7ae89b17461bce7f1023029f24319a225f05d7f77e01074ebe97d6fe3bd6d56"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/atmospheric_drag.py",
+      "destination": "src/orbitforecast/dynamics/atmospheric_drag.py",
+      "sha256": "66b02db791d8d533362bd7761402ad55b7865cbbad3cf11c96609652abf89050"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/combined_gravity.py",
+      "destination": "src/orbitforecast/dynamics/combined_gravity.py",
+      "sha256": "2cc0bff4fd49ada3475215cbb4cf6d2361a12070f9787e9ad262d45dcb2dc3b9"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/earth_orientation_gravity.py",
+      "destination": "src/orbitforecast/dynamics/earth_orientation_gravity.py",
+      "sha256": "700db6c4819a1e45dfd1883acce230bf82f776f676ba80cad7febd4245b9c252"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/gravity_drag.py",
+      "destination": "src/orbitforecast/dynamics/gravity_drag.py",
+      "sha256": "95d31c2a71df5b134a76da0846fc6d9d2eceb49e9e1384dc03aa11b4f745c29b"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/gravity_drag_srp.py",
+      "destination": "src/orbitforecast/dynamics/gravity_drag_srp.py",
+      "sha256": "ca5a71d645e65dc12a08a29a0ab8445ecce85978f467fca969675d84db94026d"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/gravity_field.py",
+      "destination": "src/orbitforecast/dynamics/gravity_field.py",
+      "sha256": "2bb330d2f159e849577241797b471ca02768d55d6b1573bab37550baa5572a7b"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/orekit_gravity.py",
+      "destination": "src/orbitforecast/dynamics/orekit_gravity.py",
+      "sha256": "0b77b3f5c8ce5016c0c1d616c2896fe0f1aeb1332002ec1c2e4d9fca67cef00e"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/reduced_force.py",
+      "destination": "src/orbitforecast/dynamics/reduced_force.py",
+      "sha256": "48b54712f9775e70de10e7f7be6625e0d74c0cedd11eb4e35107092b72f5d787"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/sgp4_adapter.py",
+      "destination": "src/orbitforecast/dynamics/sgp4_adapter.py",
+      "sha256": "256bcae16279814a0d2ee7d45aded95f14f825b01af3d0937b65e3ae3fbe725c"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/solar_radiation_pressure.py",
+      "destination": "src/orbitforecast/dynamics/solar_radiation_pressure.py",
+      "sha256": "57213c5ca610763acb239301b661978dc0bf82b6ac6818c1e2de8ad709c4a978"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/srp_propagation.py",
+      "destination": "src/orbitforecast/dynamics/srp_propagation.py",
+      "sha256": "a44e834faa734c2a97f63bbd74160d822e59a1e239548f211bea2ed40f597c68"
+    },
+    {
+      "source": "src/orbitforecast/dynamics/tudat_gravity.py",
+      "destination": "src/orbitforecast/dynamics/tudat_gravity.py",
+      "sha256": "d05ba285154336b13ebd8f37e9221a5b6f1cf87f5182e499104f17836ccf9d65"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/__init__.py",
+      "destination": "src/orbitforecast/evaluation/__init__.py",
+      "sha256": "48107641fa2339074caf6014a774053963ac3a33017e477583ca0d400186bc91"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/atmosphere_density.py",
+      "destination": "src/orbitforecast/evaluation/atmosphere_density.py",
+      "sha256": "ac92f4492b8be5412488fa18009d225123fdd1dddf225915cc715ee6f83c30c9"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/batch_least_squares.py",
+      "destination": "src/orbitforecast/evaluation/batch_least_squares.py",
+      "sha256": "7a6a2c91896c596b27c355dee6a311663f2e64dc343e497e6d789632ff3f711e"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/drag_regression.py",
+      "destination": "src/orbitforecast/evaluation/drag_regression.py",
+      "sha256": "5067b5eeee7f6f131ff403c652771e07d1a16a7f91c5432cb0f7185802f067d7"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/ensemble_calibration.py",
+      "destination": "src/orbitforecast/evaluation/ensemble_calibration.py",
+      "sha256": "9164956c904f319f4c8564a35ff2e994a786240c3b05424038aee0930db8bf0d"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/ensemble_scores.py",
+      "destination": "src/orbitforecast/evaluation/ensemble_scores.py",
+      "sha256": "3522e8ed9f0fa343649f64c1f01f3e174bd2c154d6857f8698f683bfb714fd23"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/gaussian_metrics.py",
+      "destination": "src/orbitforecast/evaluation/gaussian_metrics.py",
+      "sha256": "ebbc7e289175b128af1edc67cc68aff4e3a957a7d9486d5eee5018ca53bc79dd"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/orbit_bls.py",
+      "destination": "src/orbitforecast/evaluation/orbit_bls.py",
+      "sha256": "25723334b9d20872a305acae2a5f0da9158675ad9c36daf158d1ec04ad00d66b"
+    },
+    {
+      "source": "src/orbitforecast/evaluation/rtn.py",
+      "destination": "src/orbitforecast/evaluation/rtn.py",
+      "sha256": "581263d39a9ba4399395ceb615cb68bf13336a83419e247063e8a1634aa05ef6"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/__init__.py",
+      "destination": "src/orbitforecast/infrastructure/__init__.py",
+      "sha256": "e294537542e69908a53d8ffb69a8b6dcba3b893226b21d79c126507d9c0133a5"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/atmosphere_inputs.py",
+      "destination": "src/orbitforecast/infrastructure/atmosphere_inputs.py",
+      "sha256": "e5103329d064033bff02f519b64c03d92e064ef66e3a8cdb71badef084916a1b"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/nrlmsise00.py",
+      "destination": "src/orbitforecast/infrastructure/nrlmsise00.py",
+      "sha256": "244308daf03d80c686f2d62c9c856bd3e7f7cbbc06924dff2308a17635ef7a2e"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/numeric_validation.py",
+      "destination": "src/orbitforecast/infrastructure/numeric_validation.py",
+      "sha256": "bff614f49e2b7652562128671c016af86d5de5461c721a07e421653b06deebc0"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/orekit_frames.py",
+      "destination": "src/orbitforecast/infrastructure/orekit_frames.py",
+      "sha256": "521c97ef7cbd3718ff48393b659f9fe4555f806dc160d47b13cbc47801ec2f1b"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/position_observations.py",
+      "destination": "src/orbitforecast/infrastructure/position_observations.py",
+      "sha256": "399b7987cae16c9a0090c165df0512605963c279829360b9c6ef3f10d7427a13"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/provenance.py",
+      "destination": "src/orbitforecast/infrastructure/provenance.py",
+      "sha256": "dba1759e495d26a2839a14a1592b353b3097779492e7da421f5c3672adc1d870"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/solar_system_ephemeris.py",
+      "destination": "src/orbitforecast/infrastructure/solar_system_ephemeris.py",
+      "sha256": "757a21be26d6ea5ed803a279bde008c818193638e71350259c9a042c8d00019f"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/space_weather.py",
+      "destination": "src/orbitforecast/infrastructure/space_weather.py",
+      "sha256": "2c4ac305be7c216d5c62b09f89881d0882cac78c5d0bfbef07a76960aefb8311"
+    },
+    {
+      "source": "src/orbitforecast/infrastructure/time_frames.py",
+      "destination": "src/orbitforecast/infrastructure/time_frames.py",
+      "sha256": "92c3c6cb2ffe8692ad70d5199f18b8b74b18476ceeddc132a2047b374133622d"
+    },
+    {
+      "source": "src/orbitforecast/models/__init__.py",
+      "destination": "src/orbitforecast/models/__init__.py",
+      "sha256": "b0ba93a133f841698c8909f2ccc94e847adbfe5ea69ce7929f8a161e33d32d2d"
+    },
+    {
+      "source": "src/orbitforecast/models/b7_residual_archive.py",
+      "destination": "src/orbitforecast/models/b7_residual_archive.py",
+      "sha256": "227cf404e972082b5dde658d1296a602192dd071b0538c5998848d6bd52cf0a5"
+    },
+    {
+      "source": "src/orbitforecast/models/sgp4_closure.py",
+      "destination": "src/orbitforecast/models/sgp4_closure.py",
+      "sha256": "5607d92e11a1bc923382239c60a904432b8f6b38a4c2b7f64ec26d1b2adc9170"
+    },
+    {
+      "source": "src/orbitforecast/models/sgp4_residual_sde.py",
+      "destination": "src/orbitforecast/models/sgp4_residual_sde.py",
+      "sha256": "0d543b5bc6a6c1326cfac4c1f1b3c5030c8ccc4b33494b58a861f5596f017562"
+    },
+    {
+      "source": "src/orbitforecast/models/swarm_archive.py",
+      "destination": "src/orbitforecast/models/swarm_archive.py",
+      "sha256": "6f94324be7432788558fff9d5a14c7a0fe96f1faaacd5775cbd55cee5ac67d3d"
+    },
+    {
+      "source": "tests/fixtures/near_earth.json",
+      "destination": "tests/fixtures/near_earth.json",
+      "sha256": "ff0fe25dcf7dbaef77c5e28e66736b8cdf75adffe503582af2ae38b2b9c2face"
+    },
+    {
+      "source": "tests/test_ensemble_calibration.py",
+      "destination": "tests/test_ensemble_calibration.py",
+      "sha256": "4182e15505f0d6213cb9165102f2c90f1c3bcc9d6f3348a938e6f8accbe1bd7e"
+    },
+    {
+      "source": "tests/test_ensemble_scores.py",
+      "destination": "tests/test_ensemble_scores.py",
+      "sha256": "adfb7ebccde5c84d4081b85ebb9ac9ba767de4c5bc74853aac30014ab1f6490e"
+    },
+    {
+      "source": "tests/test_gaussian_metrics.py",
+      "destination": "tests/test_gaussian_metrics.py",
+      "sha256": "f683b0b5cea67043cce68600a6f5c92a69a8f5a6a921c878975e506df509c71d"
+    },
+    {
+      "source": "tests/test_orbit_bls.py",
+      "destination": "tests/test_orbit_bls.py",
+      "sha256": "5ae26ae10d2f3b996f65913dfcef02264f08de7121efd0e6fbc30c2ce9966bf4"
+    },
+    {
+      "source": "tests/test_reduced_force.py",
+      "destination": "tests/test_reduced_force.py",
+      "sha256": "2eb8b53365e4b741042df36821fa55418fca9a08784a9654091ae7b4853b6ba5"
+    },
+    {
+      "source": "tests/test_sgp4_adapter.py",
+      "destination": "tests/test_sgp4_adapter.py",
+      "sha256": "f686042f1a0c08d5c05de2c69cedc320391ccd2288a679330abe6605565f955e"
+    },
+    {
+      "source": "tests/test_time_frames.py",
+      "destination": "tests/test_time_frames.py",
+      "sha256": "c80c5a44b558922a539bb6083c7bac2517faac5e47a32752ca43dd885ba6190d"
+    }
+  ]
+}

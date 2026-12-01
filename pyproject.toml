@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbit-research-base"
+version = "0.1.0"
+description = "Extracted orbit research primitives and constrained residual-model reference components"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy>=1.26,<2", "scipy", "astropy>=7,<8"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+neural = ["torch", "torchsde"]
+sgp4 = ["sgp4", "dsgp4", "torch"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

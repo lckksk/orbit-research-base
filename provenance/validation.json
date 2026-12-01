@@ -1,0 +1,31 @@
+{
+  "tests": {
+    "exit_code": 0,
+    "summary": "125 passed, 2 warnings in 36.15s"
+  },
+  "example": {
+    "exit_code": 0,
+    "result": {
+      "example": "synthetic arithmetic check",
+      "center_position_error_m": 0.0,
+      "empirical_energy_score_m": 0.5
+    }
+  },
+  "identity": {
+    "source_is_extracted_repository": true,
+    "versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "astropy": "7.2.0",
+      "torch": "2.8.0+cpu",
+      "torchsde": "0.2.6",
+      "sgp4": "2.25",
+      "pytest": "9.1.1"
+    }
+  },
+  "manifest": {
+    "verified_files": 47,
+    "module_count": 33
+  },
+  "scope": "Local extraction validation using the source project Python dependency environment. No new physical propagation, training, or data download."
+}
