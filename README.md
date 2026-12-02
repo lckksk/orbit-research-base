@@ -46,4 +46,4 @@ RTN 与神经模型需要 `.[neural]`，SGP4 对照需要 `.[sgp4]`。
 
 `provenance/source-manifest.json` 记录实际复制内容、逐文件 SHA256 和来源 Git HEAD。
 从工作树提取的内容以文件哈希识别，HEAD 单独记录。
-使用前查看第三方依赖与数据许可。公开分发许可证由作者后续选择。
+本项目源码采用 [MIT License](LICENSE)。第三方依赖和外部数据适用各自的许可条款。

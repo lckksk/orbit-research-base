@@ -7,6 +7,7 @@ name = "orbit-research-base"
 version = "0.1.0"
 description = "Extracted orbit research primitives and constrained residual-model reference components"
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.11,<3.12"
 dependencies = ["numpy>=1.26,<2", "scipy", "astropy>=7,<8"]
 
